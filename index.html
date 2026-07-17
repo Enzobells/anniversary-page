@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Anniversary</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+    background:url("B124.jpg") center center/cover no-repeat;
+    min-height:100vh;
+}
+
+.page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    padding:30px;
+}
+
+.content{
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    position:relative;
+    z-index:2;
+    max-width:700px;
+}
+
+/* PHOTO */
+
+.photo{
+    width:min(340px,80vw);
+    max-width:100%;
+    border-radius:18px;
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+
+/* TITLE */
+
+.title{
+    margin-top:20px;
+    margin-bottom:10px;
+
+    font-family:"Great Vibes",cursive;
+    font-size:clamp(34px,6vw,56px);
+    color:#b06b6b;
+
+    white-space:nowrap;
+    overflow:hidden;
+    border-right:3px solid #b06b6b;
+
+    width:0;
+
+    animation:
+    typing 2.5s steps(22,end) forwards,
+    blink .7s infinite;
+
+    animation-delay:.8s;
+}
+
+/* SUBTITLE */
+
+.subtitle{
+
+    margin-top:5px;
+
+    font-family:"Playfair Display",serif;
+    font-style:italic;
+    font-weight:600;
+
+    font-size:clamp(16px,3vw,22px);
+
+    color:#4b3a2f;
+
+    opacity:0;
+
+    animation:fadeIn 1.2s forwards;
+    animation-delay:1.3s;
+}
+
+/* BUTTON */
+
+.btn{
+
+    margin-top:22px;
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#8b5e3c;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    opacity:0;
+
+    animation:fadeIn 1.2s forwards;
+    animation-delay:1.7s;
+
+}
+
+.btn:hover{
+
+    background:#73492a;
+    transform:translateY(-2px);
+
+}
+
+/* HEART CORNERS */
+
+.corner{
+
+    position:absolute;
+
+    width:170px;
+    height:170px;
+
+    z-index:1;
+
+}
+
+.top-left{
+    top:15px;
+    left:15px;
+}
+
+.top-right{
+    top:15px;
+    right:15px;
+}
+
+.bottom-left{
+    bottom:15px;
+    left:15px;
+}
+
+.bottom-right{
+    bottom:15px;
+    right:15px;
+}
+
+.corner path{
+
+    fill:rgba(158,18,0,.75);
+    stroke:rgba(158,18,0,.95);
+
+    stroke-width:5;
+
+    stroke-linejoin:round;
+
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn{
+
+    to{
+        opacity:1;
+    }
+
+}
+
+@keyframes typing{
+
+    from{
+        width:0;
+    }
+
+    to{
+        width:100%;
+    }
+
+}
+
+@keyframes blink{
+
+    50%{
+        border-color:transparent;
+    }
+
+}
+
+/* ========================= */
+/* PHONE RESPONSIVE */
+/* ========================= */
+
+@media (max-width:768px){
+
+.page{
+
+    padding:25px 18px;
+
+}
+
+.content{
+
+    width:100%;
+
+}
+
+.photo{
+
+    width:78vw;
+
+}
+
+.title{
+
+    font-size:44px;
+
+    white-space:normal;
+
+    width:auto;
+
+    border-right:none;
+
+    animation:fadeIn 1.5s forwards;
+
+}
+
+.subtitle{
+
+    font-size:18px;
+
+    margin-top:10px;
+
+}
+
+.btn{
+
+    width:100%;
+
+    max-width:250px;
+
+}
+
+.corner{
+
+    width:90px;
+    height:90px;
+
+    opacity:.55;
+
+}
+
+.top-left{
+
+    top:10px;
+    left:10px;
+
+}
+
+.top-right{
+
+    top:10px;
+    right:10px;
+
+}
+
+.bottom-left{
+
+    bottom:10px;
+    left:10px;
+
+}
+
+.bottom-right{
+
+    bottom:10px;
+    right:10px;
+
+}
+
+}
+
+@media (max-width:420px){
+
+.photo{
+
+    width:82vw;
+
+}
+
+.title{
+
+    font-size:38px;
+
+}
+
+.subtitle{
+
+    font-size:16px;
+
+}
+
+.corner{
+
+    width:70px;
+    height:70px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="page">
+
+<!-- TOP LEFT -->
+
+<svg class="corner top-left" viewBox="0 0 100 100">
+
+<path d="M50 85 C20 60,0 40,25 20 C40 5,50 15,50 25 C50 15,60 5,75 20 C100 40,80 60,50 85 Z"/>
+
+</svg>
+
+<!-- TOP RIGHT -->
+
+<svg class="corner top-right" viewBox="0 0 100 100">
+
+<path d="M50 85 C20 60,0 40,25 20 C40 5,50 15,50 25 C50 15,60 5,75 20 C100 40,80 60,50 85 Z"/>
+
+</svg>
+
+<!-- BOTTOM LEFT -->
+
+<svg class="corner bottom-left" viewBox="0 0 100 100">
+
+<path d="M50 85 C20 60,0 40,25 20 C40 5,50 15,50 25 C50 15,60 5,75 20 C100 40,80 60,50 85 Z"/>
+
+</svg>
+
+<!-- BOTTOM RIGHT -->
+
+<svg class="corner bottom-right" viewBox="0 0 100 100">
+
+<path d="M50 85 C20 60,0 40,25 20 C40 5,50 15,50 25 C50 15,60 5,75 20 C100 40,80 60,50 85 Z"/>
+
+</svg>
+
+<div class="content">
+
+<img src="Bselfie1.jpg" class="photo">
+
+<h1 class="title">❤️Happy Anniversary❤️</h1>
+
+<p class="subtitle">
+❤️My gift for you for now❤️
+</p>
+
+<a href="page2.html">
+<button class="btn">
+Next Page
+</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
